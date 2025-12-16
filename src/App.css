@@ -1,0 +1,13 @@
+.animate-mounth {
+  animation: mounthMove 1.2s 2 ease-in;
+}
+
+@keyframes mounthMove {
+  0%,
+  100% {
+    bottom: 5px;
+  }
+  50% {
+    bottom: 12px;
+  }
+}
